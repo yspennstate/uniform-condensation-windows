@@ -1,5 +1,7 @@
 # Uniform condensation windows for zero-radius random allocations
 
+Zenodo: [doi:10.5281/zenodo.23329720](https://doi.org/10.5281/zenodo.23329720) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 The paper proves that for any fixed nonnegative weight sequence with `w_0 > 0` and zero
