@@ -13,7 +13,7 @@ Janson's survey (Problem 18.40 in the preprint) in the negative. A matching shar
 theorem shows that multiplicative density of a sampled index set is necessary and
 sufficient for the universal subsequence statement.
 
-- `main.tex`, `main.pdf` — the manuscript.
+- `main.tex`, [`main.pdf`](main.pdf) — the manuscript.
 - `code/` — exact-arithmetic checks of the finite algebraic components. Python standard
   library only; every assertion is on rationals or integers, never on floats.
 - `lean/` — ten of those components restated and proved in Lean 4 against Mathlib.
