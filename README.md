@@ -1,5 +1,7 @@
 # Uniform condensation windows for zero-radius random allocations
 
+Zenodo: [10.13140/rg.2.2.14410.12481](https://doi.org/10.13140/rg.2.2.14410.12481)
+
 Zenodo: [doi:10.5281/zenodo.23329720](https://doi.org/10.5281/zenodo.23329720) (all versions).
 
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
